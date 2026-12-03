@@ -9,7 +9,7 @@ products = {
     4: {"name": "Smart Watch", "price": 2500},
     5: {"name": "Keyboard", "price": 1000},
     6: {"name": "Mouse", "price": 500}
-
+}
 
 cart = {}
 
